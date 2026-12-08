@@ -22,8 +22,8 @@
 
 ## Official App Links & Corporate Identity
 - **Website**: https://manaaddaa.com
-- **Google Play Store**: https://play.google.com/store/apps/details?id=com.manaadda.app
-- **Apple App Store**: https://apps.apple.com/app/mana-adda/id6788304417
+- **Google Play Store**: https://play.google.com/store/apps/details?id=com.nextmetaforce.manaadda&pli=1
+- **Apple App Store**: https://apps.apple.com/in/app/mana-adda/id6788304417
 - **Web App**: https://labouradda-monorepo.vercel.app
 - **Parent Entity**: NextMetaForce
 - **Headquarters**: Gowra Palladium, HITEC City, Hyderabad, Telangana 500081, India.

@@ -108,7 +108,7 @@ export const Footer = () => {
               </li>
               <li>
                 <a
-                  href="https://play.google.com/store/apps/details?id=com.manaadda.app"
+                  href="https://play.google.com/store/apps/details?id=com.nextmetaforce.manaadda&pli=1"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="hover:text-white transition-colors"
@@ -118,7 +118,7 @@ export const Footer = () => {
               </li>
               <li>
                 <a
-                  href="https://apps.apple.com/app/mana-adda/id6788304417"
+                  href="https://apps.apple.com/in/app/mana-adda/id6788304417"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="hover:text-white transition-colors"

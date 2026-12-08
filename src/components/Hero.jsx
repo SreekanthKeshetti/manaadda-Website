@@ -97,7 +97,7 @@ export const Hero = () => {
             {/* CTA Button Group */}
             <div className="flex flex-col sm:flex-row flex-wrap items-center justify-center lg:justify-start gap-4 pt-2">
               <a
-                href="https://play.google.com/store/apps/details?id=com.manaadda.app"
+                href="https://play.google.com/store/apps/details?id=com.nextmetaforce.manaadda&pli=1"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="w-full sm:w-auto inline-flex items-center justify-center gap-3 px-7 py-4 rounded-2xl bg-warm-dark text-white font-extrabold text-base hover:bg-black shadow-xl transition-all active:scale-95 group"
