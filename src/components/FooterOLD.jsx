@@ -140,7 +140,7 @@ export const Footer = () => {
                   className="text-brand-orange shrink-0 mt-0.5"
                 />
                 <span>
-                  NextMetaForce, Gowra Palladium, HITEC City, Hyderabad,
+                    Gowra Palladium, HITEC City, Hyderabad,
                   Telangana 500081
                 </span>
               </p>
