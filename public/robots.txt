@@ -16,4 +16,4 @@ User-agent: Google-Extended
 Allow: /
 
 # Official Sitemap & AI Knowledge File
-Sitemap: https://manaadda.com/sitemap.xml
+Sitemap: https://www.manaaddaa.com/sitemap.xml

@@ -138,7 +138,7 @@ export const Footer = () => {
               <p className="flex items-center gap-2">
                 <Mail size={14} className="text-brand-orange" />
                 <span>manaadda.services@gmail.com</span>
-              </p>              
+              </p>
               <p className="flex items-center gap-2">
                 <Mail size={14} className="text-brand-orange" />
                 <span>manaadda018@gmail.com</span>
@@ -149,7 +149,7 @@ export const Footer = () => {
                   className="text-brand-orange shrink-0 mt-0.5"
                 />
                 <span>
-                    Gowra Palladium, HITEC City, Hyderabad,
+                  Gowra Palladium, HITEC City, Hyderabad,
                   Telangana 500081
                 </span>
               </p>
@@ -171,7 +171,10 @@ export const Footer = () => {
             >
               Privacy Policy
             </a>
-            <a href="#" className="hover:text-white transition-colors">
+            <a
+              href="/terms.html"
+              className="hover:text-white transition-colors"
+            >
               Terms of Service
             </a>
           </div>
