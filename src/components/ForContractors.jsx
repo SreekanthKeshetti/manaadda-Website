@@ -1,13 +1,5 @@
 import React from "react";
-import { motion } from "framer-motion";
-import {
-  Building2,
-  Users,
-  FileText,
-  CheckCircle2,
-  ShieldCheck,
-  Clock,
-} from "lucide-react";
+import { Users, FileText, ShieldCheck } from "lucide-react";
 
 export const ForContractors = () => {
   return (
@@ -23,7 +15,8 @@ export const ForContractors = () => {
           </h3>
           <p className="text-base sm:text-lg text-warm-gray font-medium">
             Stop worrying about morning labor shortages. Broadcast your batch
-            requirements real-time to verified Adda workforces.
+            requirements in real time to verified Adda workforces at standardized
+            rates.
           </p>
         </div>
 
@@ -37,8 +30,8 @@ export const ForContractors = () => {
               Guaranteed Site Workforce
             </h4>
             <p className="text-xs text-warm-gray font-medium leading-relaxed">
-              Broadcast batch shifts before 9:00 PM to secure 100% worker quota
-              for next-morning site start.
+              Broadcast batch shifts before 9:00 PM with separate Men and Women
+              counts to secure 100% worker quota for next-morning site starts.
             </p>
           </div>
 
@@ -47,11 +40,12 @@ export const ForContractors = () => {
               <ShieldCheck size={24} />
             </div>
             <h4 className="font-extrabold text-xl text-warm-dark">
-              Verified & Rated Workers
+              Verified &amp; Rated Workers
             </h4>
             <p className="text-xs text-warm-gray font-medium leading-relaxed">
-              Access worker Aadhaar KYC status, emergency contacts, and global
-              reliability star ratings.
+              Access verified KYC status, emergency contacts, and reliability star
+              ratings, with worker contact numbers safely unmasked at 7:00 AM on
+              shift day.
             </p>
           </div>
 
@@ -60,11 +54,12 @@ export const ForContractors = () => {
               <FileText size={24} />
             </div>
             <h4 className="font-extrabold text-xl text-warm-dark">
-              Digital Audit & Invoicing
+              Digital Audit &amp; Invoicing
             </h4>
             <p className="text-xs text-warm-gray font-medium leading-relaxed">
-              Download clean digital GST ledger statements and attendance
-              timestamps for full project auditing.
+              Settle securely via Cashfree Payments only for present workers. Download
+              clean digital statements with Cashfree Payment IDs and Bank UTR
+              references.
             </p>
           </div>
         </div>

@@ -75,8 +75,7 @@ const ReelCard = ({ reel }) => {
             <Play size={28} />
           </div>
           <span className="text-xs font-bold text-warm-gray-light max-w-xs">
-            Add video <code className="text-brand-gold">public{reel.src}</code>{" "}
-            to watch reel.
+            Story reel coming soon! Check back shortly to watch the live interview.
           </span>
         </div>
       </div>
@@ -142,7 +141,7 @@ export const VideoReels = () => {
       location: "Jubilee Hills Check Post Adda",
       title: "How I book 5 masonry workers in 2 minutes",
       quote:
-        "No morning street-stand waiting. I lock escrow, workers arrive with GPS proof, and work starts at 9:00 AM sharp.",
+        "No morning street-stand waiting. I broadcast the batch, workers arrive with site attendance verified, and work starts at 8:00 AM sharp.",
       rating: "5.0 ★",
       badge: "CONTRACTOR STORY",
     },
@@ -152,9 +151,9 @@ export const VideoReels = () => {
       name: "Srinivas Rao",
       role: "Daily Carpenter & Loader",
       location: "Secunderabad Station Adda",
-      title: "First time receiving instant ₹1,000 EOD UPI in PhonePe",
+      title: "Direct EOD UPI transfer straight to my PhonePe",
       quote:
-        "Direct digital settlement. The full daily wage comes directly to my PhonePe at 9:00 PM tonight.",
+        "Transparent digital settlement. The verified daily wage comes directly to my PhonePe at 9:00 PM End of Day.",
       rating: "4.9 ★",
       badge: "WORKER STORY",
     },
@@ -164,9 +163,9 @@ export const VideoReels = () => {
       name: "Lakshmi Narayana",
       role: "Painter Helper",
       location: "Gachibowli X Roads Adda",
-      title: "Free ₹2 Lakh accidental insurance gave me peace",
+      title: "Accidental shift safety protection gave me peace",
       quote:
-        "Every morning GPS check-in activates free Acko insurance. My family is safe while I work.",
+        "Every morning check-in activates dedicated accidental shift safety cover funded by the platform. My family is safe while I work.",
       rating: "5.0 ★",
       badge: "SAFETY STORY",
     },
@@ -185,7 +184,7 @@ export const VideoReels = () => {
           </div>
 
           <h2 className="font-display text-3xl sm:text-5xl font-extrabold text-warm-dark tracking-tight">
-            Loved by Contractors & Workers.
+            Loved by Contractors &amp; Workers.
           </h2>
 
           <p className="text-base sm:text-lg text-warm-gray font-medium">

@@ -1,17 +1,5 @@
 import React, { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
-import {
-  UserCheck,
-  MapPin,
-  ShieldCheck,
-  IndianRupee,
-  Layers,
-  CheckCircle2,
-  ArrowRight,
-  Building2,
-  Smartphone,
-  Lock,
-} from "lucide-react";
 
 export const HowItWorks = () => {
   const [activeTab, setActiveTab] = useState("workers");
@@ -21,66 +9,66 @@ export const HowItWorks = () => {
       {
         step: "01",
         title: "KYC Verification",
-        desc: "Upload Aadhaar, PAN, and live selfie to unlock your verified worker profile.",
+        desc: "Upload Aadhaar, PAN, and a live selfie (ages 18–60) to unlock your verified worker profile.",
       },
       {
         step: "02",
         title: "Select Home Adda",
-        desc: "Choose your local Adda (e.g., Jubilee Hills, Gachibowli) to receive instant job broadcasts.",
+        desc: "Choose from 31 Hyderabad Addas to receive instant broadcasts in English, తెలుగు, or हिंदी.",
       },
       {
         step: "03",
-        title: "1-Tap Book & GPS Check-In",
-        desc: "Accept jobs real-time. Mark morning arrival using 1-tap tamper-proof GPS verification.",
+        title: "1-Tap Book & Site Check-In",
+        desc: "Book shifts in real time. Your contractor verifies morning arrival and evening checkout on site.",
       },
       {
         step: "04",
         title: "Direct EOD UPI Payout",
-        desc: "Shift completes, funds release directly from Escrow to your GPay / PhonePe UPI handle.",
+        desc: "Settled via Cashfree Escrow at End of Day directly to your GPay / PhonePe / Paytm UPI ID.",
       },
     ],
     contractors: [
       {
         step: "01",
-        title: "Create Batch Requirement",
-        desc: "Define work type, worker count, site location pin, and daily wage in under 60 seconds.",
+        title: "Create Batch Before 9 PM",
+        desc: "Pick work type, Men & Women worker counts at standardized rates, and pin your exact site address.",
       },
       {
         step: "02",
-        title: "Lock Escrow Protection",
-        desc: "Secure batch payment via Razorpay. Funds remain safely locked in Admin Escrow.",
+        title: "Verify Site Attendance",
+        desc: "Worker phones unlock at 7:00 AM on shift day. Mark Morning Present/Absent and Evening Checkout.",
       },
       {
         step: "03",
-        title: "Monitor Real-Time Attendance",
-        desc: "Track worker check-in times and live site arrival proof directly on your dashboard.",
+        title: "Settle via Cashfree Escrow",
+        desc: "Pay only for verified PRESENT workers securely through Cashfree UPI, Cards, or NetBanking.",
       },
       {
         step: "04",
-        title: "Verify & Settle Shift",
-        desc: "Approve attendance at end of day to trigger automated instant worker disbursals.",
+        title: "Instant Receipts & Audits",
+        desc: "Receive verified Cashfree Payment IDs, Bank UTR numbers, and automated EOD worker payouts.",
       },
     ],
     admin: [
       {
         step: "01",
-        title: "Identity Audit HQ",
-        desc: "Automated & manual verification of worker KYC files and Aadhaar integrity.",
+        title: "Identity & Wage HQ",
+        desc: "Audit worker KYC documents and manage transparent standardized daily wages for Men and Women.",
       },
       {
         step: "02",
-        title: "Escrow Vault Custody",
-        desc: "Holding batch capital securely until contractor approval or dispute review.",
+        title: "Cashfree Escrow Vault",
+        desc: "Hold contractor settlements securely with webhook verification and duplicate-payment safeguards.",
       },
       {
         step: "03",
-        title: "Dispute Resolution Engine",
-        desc: "Investigation of any site non-payments or attendance claims within 24 hours.",
+        title: "Dispute & Delay Engine",
+        desc: "Review overdue payment alerts, site check-in timestamps, and batch audit timelines fairly.",
       },
       {
         step: "04",
-        title: "EOD Settlement Queue",
-        desc: "Automated end-of-day batch processing and insurance fund allocations.",
+        title: "EOD Disbursal & Reserve",
+        desc: "Approve and disburse net worker payouts at End of Day with ₹10/worker Shift Safety Reserve.",
       },
     ],
   };
@@ -98,13 +86,13 @@ export const HowItWorks = () => {
           </h3>
           <p className="text-base sm:text-lg text-warm-gray font-medium">
             Seamless end-to-end synchronization between contractors, daily wage
-            workers, and central administrative escrow.
+            workers, and central Cashfree escrow.
           </p>
         </div>
 
         {/* Interactive Role Tabs */}
         <div className="flex justify-center mb-12">
-          <div className="inline-flex p-1.5 rounded-2xl bg-warm-dark text-white shadow-xl">
+          <div className="inline-flex flex-wrap justify-center p-1.5 rounded-2xl bg-warm-dark text-white shadow-xl gap-1">
             <button
               onClick={() => setActiveTab("workers")}
               className={`px-6 py-3 rounded-xl font-extrabold text-sm transition-all ${

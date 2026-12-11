@@ -22,7 +22,10 @@ const AnimatedCounter = ({
 
     const timer = setInterval(() => {
       start += increment;
-      if ((increment > 0 && start >= end) || (increment <= 0 && start <= end)) {
+      if (
+        (increment > 0 && start >= end) ||
+        (increment <= 0 && start <= end)
+      ) {
         setCount(end);
         clearInterval(timer);
       } else {
@@ -57,7 +60,6 @@ export const Stats = () => {
     return () => clearInterval(interval);
   }, [inView]);
 
-  // Neutral, professional metric labels with zero confrontational phrasing
   const stats = [
     {
       target: 31,
@@ -71,15 +73,15 @@ export const Stats = () => {
       decimals: 0,
       suffix: "%",
       label: "Direct EOD UPI Settlement",
-      desc: "Instant Evening Transfers",
+      desc: "Powered by Cashfree Escrow",
     },
     {
-      target: 0,
+      target: 50,
       decimals: 0,
       prefix: "₹",
       suffix: "",
-      label: "Hidden Deductions",
-      desc: "100% Direct Worker Payouts",
+      label: "Flat Platform Service Fee",
+      desc: "Transparent Pricing • Per Shift",
     },
     {
       target: 4.8,

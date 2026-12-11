@@ -39,7 +39,7 @@ export const Problem = () => {
               </div>
 
               <h4 className="font-display text-2xl sm:text-3xl font-bold text-white">
-                Manual & Unpredictable Hiring
+                Manual &amp; Unpredictable Hiring
               </h4>
 
               <ul className="space-y-4 text-sm font-medium text-warm-gray-light">
@@ -113,7 +113,7 @@ export const Problem = () => {
               </div>
 
               <h4 className="font-display text-2xl sm:text-3xl font-bold text-warm-dark">
-                Protected, Verified & Direct
+                Protected, Verified &amp; Direct
               </h4>
 
               <ul className="space-y-4 text-sm font-medium text-warm-gray">
@@ -126,8 +126,8 @@ export const Problem = () => {
                     <strong className="text-warm-dark">
                       Book Shifts From Home:
                     </strong>{" "}
-                    Accept jobs in real time with pre-verified daily wages
-                    before leaving your house.
+                    Accept jobs in real time with confirmed daily wages before
+                    leaving your house.
                   </span>
                 </li>
                 <li className="flex items-start gap-3">
@@ -137,21 +137,10 @@ export const Problem = () => {
                   />
                   <span>
                     <strong className="text-warm-dark">
-                      Pre-Agreed Transparent Terms:
+                      Standardized Daily Wages:
                     </strong>{" "}
-                    Direct contractor-to-worker connection with complete
-                    transparent digital ledger.
-                  </span>
-                </li>
-                <li className="flex items-start gap-3">
-                  <CheckCircle2
-                    size={18}
-                    className="text-emerald-600 shrink-0 mt-0.5"
-                  />
-                  <span>
-                    <strong className="text-warm-dark">EOD Payements:</strong>{" "}
-                    Contractor funds locked before shift starts; direct EOD UPI
-                    payout.
+                    Official Men &amp; Women wage rates with transparent ₹50
+                    platform fee and digital audit ledger.
                   </span>
                 </li>
                 <li className="flex items-start gap-3">
@@ -161,9 +150,23 @@ export const Problem = () => {
                   />
                   <span>
                     <strong className="text-warm-dark">
-                      Free Accidental Shift Insurance:
+                      Cashfree Escrow &amp; EOD UPI Payments:
                     </strong>{" "}
-                    Full ₹2,00,000 coverage on every active GPS check-in.
+                    Attendance verified on site, settled via Cashfree Escrow,
+                    and paid directly to worker UPI IDs.
+                  </span>
+                </li>
+                <li className="flex items-start gap-3">
+                  <CheckCircle2
+                    size={18}
+                    className="text-emerald-600 shrink-0 mt-0.5"
+                  />
+                  <span>
+                    <strong className="text-warm-dark">
+                      Shift Safety Reserve:
+                    </strong>{" "}
+                    Platform-funded accidental safety protection allocated on
+                    every verified worker shift.
                   </span>
                 </li>
               </ul>

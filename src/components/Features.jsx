@@ -40,13 +40,11 @@ export const Features = () => {
 
       {/* --- ORGANIC AMBIENT BREATHING GRID PATCHES (When Stationary) --- */}
       <div className="absolute inset-0 pointer-events-none overflow-hidden z-0">
-        {/* Soft Breathing Tile 1 */}
         <motion.div
           animate={{ opacity: [0.05, 0.25, 0.05] }}
           transition={{ duration: 6, repeat: Infinity, ease: "easeInOut" }}
           className="absolute top-[20%] left-[25%] w-72 h-72 rounded-full bg-brand-orange/15 blur-3xl"
         />
-        {/* Soft Breathing Tile 2 */}
         <motion.div
           animate={{ opacity: [0.05, 0.2, 0.05] }}
           transition={{
@@ -77,7 +75,7 @@ export const Features = () => {
 
         {/* Asymmetric Bento Grid */}
         <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-          {/* Bento Card 1: GPS Proof (Large 2 cols) */}
+          {/* Bento Card 1: Verified Attendance (Large 2 cols) */}
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
@@ -89,23 +87,23 @@ export const Features = () => {
                 <MapPin size={24} />
               </div>
               <h4 className="font-display text-2xl font-bold text-white">
-                1-Tap GPS Proof of Attendance
+                Verified Shift Attendance &amp; Privacy
               </h4>
               <p className="text-sm text-warm-gray-light leading-relaxed max-w-xl">
-                Eliminates attendance proxy and non-arrival disputes. Workers
-                check in on arrival using high-accuracy native GPS location tags
-                cross-referenced with the site address pin.
+                Eliminates proxy and arrival disputes. Contractors mark Morning
+                Present/Absent and Evening Checkout on site, with worker phone
+                numbers time-locked and unmasked only at 7:00 AM on shift day.
               </p>
             </div>
             <div className="p-4 rounded-2xl bg-white/5 border border-white/10 flex items-center justify-between text-xs font-mono">
               <span className="text-emerald-400">
-                LAT: 17.4325 | LNG: 78.4111
+                STATUS: MORNING &amp; EVENING VERIFIED
               </span>
-              <span className="text-warm-gray-light">TIMESTAMP VERIFIED</span>
+              <span className="text-warm-gray-light">PHONE PRIVACY ACTIVE</span>
             </div>
           </motion.div>
 
-          {/* Bento Card 2: Razorpay Escrow Protection */}
+          {/* Bento Card 2: Cashfree Escrow Protection */}
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
@@ -118,15 +116,16 @@ export const Features = () => {
                 <Lock size={24} />
               </div>
               <h4 className="font-display text-xl font-bold text-white">
-                Razorpay Escrow Vault
+                Cashfree Escrow Vault
               </h4>
               <p className="text-xs text-warm-gray-light leading-relaxed">
-                Contractors prepay batch wages into secure escrow before work
-                begins, ensuring guaranteed end-of-day compensation.
+                Contractors settle shift wages securely via Cashfree Payments
+                only for present workers, backed by real-time webhooks and bank
+                reference UTR tracking.
               </p>
             </div>
             <div className="text-xs font-extrabold text-emerald-400">
-              100% Guaranteed Disbursal
+              Pay Only For Present Workers
             </div>
           </motion.div>
 
@@ -147,15 +146,15 @@ export const Features = () => {
               </h4>
               <p className="text-xs text-warm-gray-light leading-relaxed">
                 Automated daily wage transfers straight to GPay, PhonePe, or
-                Paytm UPI accounts with zero cash handling friction.
+                Paytm UPI accounts at End of Day with zero cash handling friction.
               </p>
             </div>
             <div className="text-xs font-extrabold text-brand-gold">
-              Instant Evening Disbursal
+              Transparent ₹50 Platform Fee
             </div>
           </motion.div>
 
-          {/* Bento Card 4: Free Shift Insurance (Large 2 cols) */}
+          {/* Bento Card 4: Shift Safety Protection (Large 2 cols) */}
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
@@ -168,12 +167,12 @@ export const Features = () => {
                 <ShieldCheck size={24} />
               </div>
               <h4 className="font-display text-2xl font-bold text-white">
-                Free Accidental Shift Insurance
+                Platform-Funded Shift Safety Reserve
               </h4>
               <p className="text-sm text-warm-gray-light leading-relaxed max-w-xl">
-                Every verified morning check-in automatically activates full
-                accidental cover , safeguarding daily wage families against
-                workplace hazards.
+                Every verified morning attendance activates dedicated accidental
+                safety cover funded by the platform (₹10 per worker absorbed
+                directly by Mana Adda), protecting daily wage families.
               </p>
             </div>
             <div className="flex items-center gap-4 text-xs font-bold text-blue-400">

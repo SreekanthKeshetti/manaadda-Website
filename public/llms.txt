@@ -1,17 +1,18 @@
 # Mana Adda™ — India's Daily Labour, Organized
 
-> Mana Adda™ is an on-demand blue-collar labor marketplace and digital infrastructure platform digitizing India's informal daily wage labor economy. Tagline: "మన పని. మన భద్రత. మన పైసా." (Our Work. Our Safety. Our Money.) Powered by NextMetaForce.
+> Mana Adda™ is an on-demand blue-collar labor marketplace and digital infrastructure platform digitizing India's informal daily wage labor economy. Tagline: "మన పని. మన భద్రత. మన పైసా." (Our Work. Our Safety. Our Money.) Operated by MANAADDA SERVICES LLP and built & powered by NextMetaForce Consulting LLP.
 
 ## Core Value Proposition
-- **For Daily Wage Workers**: Browse nearby Adda jobs, receive GPS-verified check-ins, benefit from free accidental shift insurance, and get direct 100% end-of-day (EOD) UPI settlements to PhonePe, Google Pay, or Paytm. Zero middleman cuts.
-- **For Contractors & Builders**: Post daily batch labor requirements, ensure 100% site workforce arrival with GPS verification, lock shift wages in secure Razorpay Escrow, and download digital GST audit ledgers.
+- **For Daily Wage Workers**: Browse nearby Adda jobs with standardized daily wages, complete Aadhaar & PAN KYC verification, track morning & evening shift attendance, and receive direct end-of-day (EOD) UPI settlements to PhonePe, Google Pay, or Paytm.
+- **For Contractors & Builders**: Post daily batch labor requirements with separate Men and Women counts at standardized official rates, track verified site attendance, settle payments securely via Cashfree Escrow, and inspect complete digital audit logs with Payment IDs and UTRs.
 - **Dual-Context Architecture**: Allows senior masons and workers to switch between Worker Mode (Laborer) and Hirer Mode (Contractor) in 1-tap without changing accounts.
 
 ## Key Technical & Financial Safeguards
-- **1-Tap GPS Attendance**: Real-time native GPS verification cross-referenced with site pins to eliminate proxy disputes.
-- **Razorpay Escrow Vault**: Pre-funded batch wages safely locked before work begins and automatically disbursed at end of day.
-- **Direct EOD UPI Payouts**: Automated instant transfers straight to worker UPI accounts without cash friction.
-- **Free Shift Insurance**: Every morning check-in activates accidental insurance cover safeguarding daily wage families.
+- **Standardized Gender-Based Daily Wages**: Official daily rates for Men and Women set transparently so there is no wage haggling.
+- **Cashfree Escrow Vault**: Verified shift wages are settled via Cashfree Payments into Admin Escrow and disbursed directly to workers' UPI accounts at End of Day.
+- **Verified Attendance & Phone Privacy**: Contractors mark Morning Present/Absent and Evening Checkout on shift day; phone numbers stay masked until 7:00 AM IST on shift day.
+- **Transparent INR Fees**: ₹50 Platform Service Fee per verified present worker (plus ₹10 per present worker absorbed by the platform toward accidental shift protection). Free cancellation before 8:00 PM night prior; ₹150 late cancellation fee between 8:00 PM and 6:00 AM shift day.
+- **Multilingual UI**: Full support for English, Telugu (తెలుగు), and Hindi (हिंदी).
 
 ## Hyderabad Geographic Coverage (31 Master Addas)
 - **Central & West**: Jubilee Hills Check Post, Yousufguda, Panjagutta, Ameerpet, Banjara Hills Rd 12, Tolichowki, Mehdipatnam.
@@ -25,6 +26,8 @@
 - **Google Play Store**: https://play.google.com/store/apps/details?id=com.nextmetaforce.manaadda&pli=1
 - **Apple App Store**: https://apps.apple.com/in/app/mana-adda/id6788304417
 - **Web App**: https://labouradda-monorepo.vercel.app
-- **Parent Entity**: NextMetaForce
-- **Headquarters**: Gowra Palladium, HITEC City, Hyderabad, Telangana 500081, India.
+- **Operating Entity**: MANAADDA SERVICES LLP
+- **Built & Powered By**: NextMetaForce Consulting LLP (https://nextmetaforce.com)
+- **Registered Office**: Dammaiguda, Alwal, Hyderabad, Telangana 500015, India
+- **Phone**: +91 9059392872
 - **Official Contact**: manaadda018@gmail.com, manaadda.services@gmail.com
